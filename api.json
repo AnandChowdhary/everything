@@ -253,7 +253,7 @@
       "description": "🔂 Ralph loop with PRs: Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging",
       "stars": 1389,
       "issues": 2,
-      "forks": 93,
+      "forks": 92,
       "watchers": 1389,
       "topics": [
         "ai",
@@ -2696,10 +2696,10 @@
     "source": "https://github.com/upptime/upptime",
     "data": {
       "description": "⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary",
-      "stars": 17212,
+      "stars": 17216,
       "issues": 64,
       "forks": 1044,
-      "watchers": 17212,
+      "watchers": 17216,
       "topics": [
         "incidents-reports",
         "status",
@@ -3884,10 +3884,10 @@
     "source": "https://github.com/AnandChowdhary/language-icons",
     "data": {
       "description": "🈹 Better icons for languages, because flags just don't cut it",
-      "stars": 73,
+      "stars": 74,
       "issues": 7,
       "forks": 21,
-      "watchers": 73,
+      "watchers": 74,
       "topics": [
         "generator",
         "icons",
@@ -3992,8 +3992,8 @@
     "data": {
       "description": "📅 Calendar link generator for popular services",
       "stars": 630,
-      "issues": 8,
-      "forks": 76,
+      "issues": 7,
+      "forks": 77,
       "watchers": 630,
       "topics": [
         "calendar",
@@ -4063,10 +4063,10 @@
     "source": "https://github.com/AnandChowdhary/hello-bar",
     "data": {
       "description": "👋 Greet your visitors with a hello bar",
-      "stars": 75,
+      "stars": 74,
       "issues": 6,
       "forks": 10,
-      "watchers": 75,
+      "watchers": 74,
       "topics": [
         "engagement",
         "hellobar",
