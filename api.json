@@ -251,10 +251,10 @@
     "source": "https://github.com/AnandChowdhary/continuous-claude",
     "data": {
       "description": "🔂 Ralph loop with PRs: Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging",
-      "stars": 1389,
+      "stars": 1386,
       "issues": 2,
       "forks": 92,
-      "watchers": 1389,
+      "watchers": 1386,
       "topics": [
         "ai",
         "ai-agents",
@@ -2415,10 +2415,10 @@
     "source": "https://github.com/AnandChowdhary/bookshelf-action",
     "data": {
       "description": "📚 Track your reading using GitHub Actions",
-      "stars": 73,
+      "stars": 74,
       "issues": 2,
       "forks": 20,
-      "watchers": 73,
+      "watchers": 74,
       "topics": [
         "api",
         "books",
@@ -2696,10 +2696,10 @@
     "source": "https://github.com/upptime/upptime",
     "data": {
       "description": "⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary",
-      "stars": 17216,
+      "stars": 17229,
       "issues": 64,
       "forks": 1044,
-      "watchers": 17216,
+      "watchers": 17229,
       "topics": [
         "incidents-reports",
         "status",
