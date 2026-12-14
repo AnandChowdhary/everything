@@ -251,10 +251,10 @@
     "source": "https://github.com/AnandChowdhary/continuous-claude",
     "data": {
       "description": "🔂 Ralph loop with PRs: Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging",
-      "stars": 1386,
+      "stars": 1385,
       "issues": 2,
-      "forks": 92,
-      "watchers": 1386,
+      "forks": 91,
+      "watchers": 1385,
       "topics": [
         "ai",
         "ai-agents",
@@ -833,10 +833,10 @@
     "source": "https://github.com/AnandChowdhary/deliverabilityguide.com",
     "data": {
       "description": "📧 Never end in spam with the world's most comprehensive email deliverability checklist",
-      "stars": 26,
-      "issues": 2,
-      "forks": 2,
-      "watchers": 26,
+      "stars": 27,
+      "issues": 3,
+      "forks": 3,
+      "watchers": 27,
       "topics": [
         "deliverability",
         "dns",
@@ -2697,8 +2697,8 @@
     "data": {
       "description": "⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary",
       "stars": 17229,
-      "issues": 64,
-      "forks": 1044,
+      "issues": 65,
+      "forks": 1045,
       "watchers": 17229,
       "topics": [
         "incidents-reports",
@@ -3992,8 +3992,8 @@
     "data": {
       "description": "📅 Calendar link generator for popular services",
       "stars": 630,
-      "issues": 7,
-      "forks": 77,
+      "issues": 8,
+      "forks": 78,
       "watchers": 630,
       "topics": [
         "calendar",
@@ -4558,10 +4558,10 @@
     "source": "https://github.com/elninotech/uppload",
     "data": {
       "description": "📁 JavaScript image uploader and editor, no backend required",
-      "stars": 1874,
+      "stars": 1873,
       "issues": 52,
       "forks": 130,
-      "watchers": 1874,
+      "watchers": 1873,
       "topics": [
         "file-upload",
         "hacktoberfest",
