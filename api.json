@@ -112,7 +112,7 @@
     "data": {
       "description": "Rust CLI for file-based database with HTTP API and UI",
       "stars": 2,
-      "issues": 4,
+      "issues": 0,
       "forks": 0,
       "watchers": 2,
       "topics": [],
@@ -251,10 +251,10 @@
     "source": "https://github.com/AnandChowdhary/continuous-claude",
     "data": {
       "description": "🔂 Ralph loop with PRs: Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging",
-      "stars": 1386,
+      "stars": 1385,
       "issues": 2,
-      "forks": 91,
-      "watchers": 1386,
+      "forks": 89,
+      "watchers": 1385,
       "topics": [
         "ai",
         "ai-agents",
@@ -264,7 +264,7 @@
       ],
       "language": "Shell",
       "languageColor": "#89e051",
-      "openGraphImageUrl": "https://opengraph.githubassets.com/0e281ac0298a523c5281ad59c5b61487dcaa0335724cc8be1d930947dba23e39/AnandChowdhary/continuous-claude"
+      "openGraphImageUrl": "https://opengraph.githubassets.com/f2518093a365cfb516a80001221ae194bc8a735f65563b2551c418defda0eb70/AnandChowdhary/continuous-claude"
     }
   },
   {
@@ -1291,7 +1291,7 @@
       "description": "🎁 Daily messages for birthday reminders using GitHub Actions",
       "stars": 7,
       "issues": 2,
-      "forks": 3,
+      "forks": 2,
       "watchers": 7,
       "topics": [
         "birthday",
@@ -2416,7 +2416,7 @@
     "data": {
       "description": "📚 Track your reading using GitHub Actions",
       "stars": 74,
-      "issues": 2,
+      "issues": 1,
       "forks": 20,
       "watchers": 74,
       "topics": [
@@ -2696,10 +2696,10 @@
     "source": "https://github.com/upptime/upptime",
     "data": {
       "description": "⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary",
-      "stars": 17239,
+      "stars": 17241,
       "issues": 65,
       "forks": 1043,
-      "watchers": 17239,
+      "watchers": 17241,
       "topics": [
         "incidents-reports",
         "status",
@@ -3992,7 +3992,7 @@
     "data": {
       "description": "📅 Calendar link generator for popular services",
       "stars": 630,
-      "issues": 8,
+      "issues": 4,
       "forks": 78,
       "watchers": 630,
       "topics": [
